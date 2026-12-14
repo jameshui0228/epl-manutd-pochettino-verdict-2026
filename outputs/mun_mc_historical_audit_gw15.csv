@@ -1,0 +1,5 @@
+segment,G,actual_pts,xPts,ci90_low,ci90_high,diff,p_le_act
+Carrick_2627 (10G),10,8,13.11,7,19,-5.11,10.73
+Poch_All_5G (GW11-15),5,3,6.49,2,10,-3.49,13.69
+Poch_Pure_11v11 (4G),4,3,6.4,2,10,-3.4,13.93
+ManUtd_2627_All (15G),15,11,19.62,12,27,-8.62,3.75

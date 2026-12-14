@@ -1,0 +1,46 @@
+{
+  "as_of": "2026-12-14",
+  "series": "Man Utd 2026/27 Crisis Study — Part 2 (Pochettino Sack vs Keep Verdict)",
+  "part1_repo": "https://github.com/jameshui0228/epl-manutd-carrick-pochettino-2026",
+  "league_position": 19,
+  "points": 11,
+  "record": "2W-5D-8L",
+  "xg_total": 27.48,
+  "xg_rank": 4,
+  "xga_total": 29.66,
+  "xga_rank": 19,
+  "finishing_delta": -8.48,
+  "cross_val_r": {
+    "xg": 0.999,
+    "xga": 0.9904
+  },
+  "poch_5g_epl": {
+    "W": 1,
+    "D": 0,
+    "L": 4,
+    "gf": 5,
+    "ga": 13,
+    "raw_xg": 1.9,
+    "raw_xga": 2.36
+  },
+  "poch_pure_11v11_4g": {
+    "xg": 2.22,
+    "xga": 1.86,
+    "xgd": 0.36,
+    "opp_xg_per_shot": 0.173,
+    "palace_opp_xg_per_shot": 0.207
+  },
+  "relegation_odds_pct_231_fixtures": {
+    "S4_keep_plus_jan_fixes": 2.4,
+    "S2_keep_11v11_norm": 11.7,
+    "S3_panic_sack_now_3rd_manager": 34.1,
+    "S0_season_avg_15g": 36.1,
+    "S1_poch_raw_5g_pace": 57.6,
+    "S5_injury_spiral_no_fix": 65.0
+  },
+  "festive_5match_xpts": {
+    "keep": 7.41,
+    "panic_sack": 4.64,
+    "keep_plus_fix": 8.78
+  }
+}

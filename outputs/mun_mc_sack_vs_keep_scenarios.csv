@@ -1,0 +1,7 @@
+scenario,mean_pts,p10_pts,p90_pts,med_rank,releg_pct,bottom_half_pct,top10_pct
+S0_Season_Avg_15G,40.4,32,48,17,36.1,96.3,3.7
+S1_Poch_Raw_5G_Pace,36.9,29,45,18,57.6,99.1,0.9
+S2_Poch_Keep_11v11_Norm,46.1,38,54,14,11.7,80.8,19.1
+S3_Panic_Sack_3rd_Manager,40.8,33,49,16,34.1,96.0,4.0
+S4_Keep_Plus_Jan_Fixes,51.3,43,59,11,2.4,52.7,47.3
+S5_Injury_Spiral_No_Fix,35.7,28,43,18,65.0,99.5,0.5

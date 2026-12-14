@@ -1,0 +1,16 @@
+gw,date,H_A,opp,opp_pos,opp_pts,mode,win_pct,draw_pct,loss_pct,xPts
+16,2026-12-20,A,Arsenal,1,34,Keep_Poch_11v11,25.5,20.1,54.4,0.97
+17,2026-12-27,H,Nott'm Forest,14,15,Keep_Poch_11v11,46.0,20.7,33.3,1.59
+18,2026-12-30,H,Sunderland,17,13,Keep_Poch_11v11,55.9,18.9,25.2,1.87
+19,2027-01-02,A,Brighton,3,27,Keep_Poch_11v11,30.5,19.8,49.6,1.11
+20,2027-01-07,H,Newcastle,9,22,Keep_Poch_11v11,56.0,19.5,24.5,1.87
+16,2026-12-20,A,Arsenal,1,34,Panic_Sack_Shock,12.2,14.9,72.9,0.51
+17,2026-12-27,H,Nott'm Forest,14,15,Panic_Sack_Shock,26.6,20.3,53.0,1.0
+18,2026-12-30,H,Sunderland,17,13,Panic_Sack_Shock,34.4,21.6,44.0,1.25
+19,2027-01-02,A,Brighton,3,27,Panic_Sack_Shock,14.7,15.7,69.6,0.6
+20,2027-01-07,H,Newcastle,9,22,Panic_Sack_Shock,35.2,21.9,42.8,1.28
+16,2026-12-20,A,Arsenal,1,34,Keep_Plus_Defense_Fix,34.6,23.1,42.3,1.27
+17,2026-12-27,H,Nott'm Forest,14,15,Keep_Plus_Defense_Fix,55.2,20.5,24.3,1.86
+18,2026-12-30,H,Sunderland,17,13,Keep_Plus_Defense_Fix,64.1,18.4,17.6,2.11
+19,2027-01-02,A,Brighton,3,27,Keep_Plus_Defense_Fix,40.6,22.3,37.1,1.44
+20,2027-01-07,H,Newcastle,9,22,Keep_Plus_Defense_Fix,63.5,19.1,17.3,2.1
